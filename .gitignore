@@ -1,0 +1,14 @@
+.env*
+*credentials*.json
+*token*.json
+__pycache__/
+.ipynb_checkpoints/
+output/
+models/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.safetensors
+*.ckpt
+*.pt
